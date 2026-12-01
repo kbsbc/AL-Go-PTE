@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/microsoft/AL-Go-Actions/v10.1/.Modules/settings.schema.json",
-  "country": "us",
+  "country": "no",
   "appFolders": [],
   "testFolders": [],
   "bcptTestFolders": []
